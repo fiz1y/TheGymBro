@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheGymBros — Personal Trainer Workout Plan &amp; Health Progress System</title>
+    <meta
+      name="description"
+      content="TheGymBros: Personal Trainer Aliff Amjad bin Jefri's workout plan, diet guidance, and client health progress management platform."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container">
+          <div class="header-bar">
+            <a href="#top" class="brand-wordmark">TheGymBros</a>
+
+            <nav aria-label="Primary navigation" class="header-nav">
+              <a href="#how-it-works" class="nav-link">How It Works</a>
+              <a href="#muscle" class="nav-link">Strength</a>
+            </nav>
+
+            <div class="header-action">
+              <div id="header-guest" class="header-action">
+                <button type="button" class="btn btn-ghost-dark btn-sm" data-open-auth="login">Log In</button>
+                <button type="button" class="btn btn-lime btn-sm" data-open-auth="signup">
+                  <span>Client Sign Up</span>
+                  <span class="btn-plus-dot" aria-hidden="true">+</span>
+                </button>
+              </div>
+              <div id="header-user" class="header-action is-hidden">
+                <a id="header-workspace-link" href="#" class="btn btn-lime btn-sm">My Workspace</a>
+                <span class="user-session-label">
+                  <span id="header-user-name"></span> · <span id="header-user-role" class="user-role-meta"></span>
+                </span>
+                <button type="button" class="btn btn-ghost-dark btn-sm" id="header-logout-btn">Log Out</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="top" class="site-main">
+        <!-- 1. Hero Bento Box -->
+        <section class="hero-section">
+          <div class="container">
+            <div class="hero-bento-shell">
+              <div class="hero-bento-left">
+                <article class="hero-cream-card">
+                  <div class="hero-cream-head">
+                    <span>Recommended · Coach Aliff Amjad</span>
+                    <span class="cream-dots" aria-hidden="true">•••</span>
+                  </div>
+
+                  <div>
+                    <h1 class="hero-title">Structured Workout Plans, Diet Guidance &amp; Progress Tracking</h1>
+                    <p class="hero-lead">
+                      Receive personalized exercise checklists, hit your daily macros, and sync your live completion rate directly with Coach Amjad.
+                    </p>
+                  </div>
+
+                  <div class="hero-cream-actions">
+                    <button type="button" class="btn btn-outline-ink btn-md" data-open-auth="signup">
+                      Join as a Client
+                    </button>
+                  </div>
+
+                  <div class="hero-cream-foot">
+                    <span>1-Minute Training Fundamentals</span>
+                  </div>
+                </article>
+              </div>
+
+              <div class="hero-bento-right">
+                <img
+                  src="images/hero-gym.jpg"
+                  alt="Athlete preparing for a training session inside a sunlit gym studio"
+                  class="media-cover"
+                />
+                <div class="hero-floating-card">
+                  <span class="hero-floating-eyebrow">Sentul · Personal Trainer</span>
+                  <p class="hero-floating-title">Aliff Amjad bin Jefri</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. How It Works -->
+        <section id="how-it-works" aria-labelledby="how-heading" class="section-block">
+          <div class="container">
+            <div class="section-center-head">
+              <span class="pill-eyebrow">How It Works</span>
+              <h2 id="how-heading" class="section-title">Start Training in 3 Steps</h2>
+            </div>
+
+            <div class="three-card-grid">
+              <article class="bento-light-card">
+                <span class="card-metric-tag">01 · Setup</span>
+                <div>
+                  <h3 class="card-title">Create Your Client Profile</h3>
+                  <p class="card-copy">Sign up with your fitness goal, experience level, age, and weight.</p>
+                </div>
+                <div class="bento-card-foot">
+                  <span class="card-foot-meta">Takes 30 seconds</span>
+                </div>
+              </article>
+
+              <article class="bento-light-card">
+                <span class="card-metric-tag">02 · Execute</span>
+                <div>
+                  <h3 class="card-title">Check Off Tailored Plans</h3>
+                  <p class="card-copy">Coach Amjad assigns customized workout checklists and diet targets that update your completion rate live.</p>
+                </div>
+                <div class="bento-card-foot">
+                  <span class="card-foot-meta">Real-time sync</span>
+                </div>
+              </article>
+
+              <article class="bento-light-card">
+                <span class="card-metric-tag">03 · Progress</span>
+                <div>
+                  <h3 class="card-title">Log &amp; Update Your Coach</h3>
+                  <p class="card-copy">Leave workout updates right under your exercises and get direct coach replies.</p>
+                </div>
+                <div class="bento-card-foot">
+                  <span class="card-foot-meta">Coach replies</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3A. Muscle Gain & Fat Loss -->
+        <section id="muscle" aria-labelledby="muscle-heading" class="section-block">
+          <div class="container">
+            <div class="section-center-head">
+              <span class="pill-eyebrow">01 · Muscle Gain &amp; Fat Loss</span>
+              <h2 id="muscle-heading" class="section-title">Precise Macros &amp; Lifting Shape Your Body</h2>
+            </div>
+
+            <div class="three-card-grid">
+              <article class="bento-light-card compact-card">
+                <span class="card-metric-tag">1.6–2.2g / kg</span>
+                <h3 class="card-title">Hit Protein Precisely</h3>
+                <p class="card-copy">Protects lean muscle during a fat-loss phase and fuels hypertrophy during a surplus.</p>
+              </article>
+
+              <article class="bento-light-card compact-card">
+                <span class="card-metric-tag">20–30% Fats</span>
+                <h3 class="card-title">Balance Carbs &amp; Healthy Fats</h3>
+                <p class="card-copy">Use carbs to power heavy compound sets and keep healthy fats steady for hormone and joint recovery.</p>
+              </article>
+
+              <article class="bento-light-card compact-card">
+                <span class="card-metric-tag">+1 Rep / Week</span>
+                <h3 class="card-title">Progressive Overload</h3>
+                <p class="card-copy">Add a rep or a small amount of weight consistently so your muscles have a clear reason to adapt.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-bottom">
+            <span>© 2026 TheGymBros · Personal Training Management System</span>
+            <span>Managed by Personal Trainer Aliff Amjad bin Jefri · Sentul</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Client Sign Up & Member Log In Modal -->
+    <div id="auth-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <p class="eyebrow-tight">TheGymBros · Client &amp; Coach Access</p>
+            <h2 id="auth-modal-title" class="modal-title">Create Your Client Account</h2>
+          </div>
+          <button type="button" class="modal-close" id="auth-modal-close" aria-label="Close account dialog">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body" id="auth-form-container">
+          <div class="two-switch" id="auth-mode-switch" role="tablist" aria-label="Authentication mode">
+            <button type="button" role="tab" aria-selected="true" class="switch-btn is-dark-active" data-auth-mode="signup">Client Sign Up</button>
+            <button type="button" role="tab" aria-selected="false" class="switch-btn" data-auth-mode="login">Log In</button>
+          </div>
+
+          <form id="signup-form" class="auth-form" novalidate>
+            <div class="two-col-fields">
+              <div>
+                <label for="signup-name" class="field-label">Full Name</label>
+                <input id="signup-name" type="text" required placeholder="Alex Rivera" class="field-input" />
+              </div>
+              <div>
+                <label for="signup-username" class="field-label">Username</label>
+                <input id="signup-username" type="text" required placeholder="@alexlifts" class="field-input" />
+              </div>
+            </div>
+
+            <div class="two-col-fields">
+              <div>
+                <label for="signup-email" class="field-label">Email</label>
+                <input id="signup-email" type="email" required placeholder="alex@example.com" class="field-input" />
+              </div>
+              <div>
+                <label for="signup-password" class="field-label">Password</label>
+                <input id="signup-password" type="password" required placeholder="6+ characters" class="field-input" />
+              </div>
+            </div>
+
+            <div>
+              <span class="field-label">Primary Fitness Goal</span>
+              <div class="three-col-fields" id="signup-goal-switch">
+                <button type="button" class="goal-toggle-btn is-selected" data-signup-goal="fat-loss">Fat Loss</button>
+                <button type="button" class="goal-toggle-btn" data-signup-goal="muscle">Muscle</button>
+                <button type="button" class="goal-toggle-btn" data-signup-goal="endurance">Endurance</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="field-label">Experience Level</span>
+              <div class="three-col-fields" id="signup-exp-switch">
+                <button type="button" class="goal-toggle-btn is-selected" data-signup-exp="beginner">Beginner</button>
+                <button type="button" class="goal-toggle-btn" data-signup-exp="intermediate">Intermediate</button>
+                <button type="button" class="goal-toggle-btn" data-signup-exp="advanced">Advanced</button>
+              </div>
+            </div>
+
+            <div class="two-col-fields">
+              <div>
+                <label for="signup-age" class="field-label">Age</label>
+                <input id="signup-age" type="number" min="10" max="100" required placeholder="e.g., 24" class="field-input" />
+              </div>
+              <div>
+                <label for="signup-weight" class="field-label">Weight (kg)</label>
+                <input id="signup-weight" type="number" min="25" max="300" step="0.1" required placeholder="e.g., 70" class="field-input" />
+              </div>
+            </div>
+
+            <p id="signup-error" role="alert" class="form-error is-hidden"></p>
+
+            <div class="modal-foot">
+              <span class="modal-foot-note">Coached directly by Personal Trainer Aliff Amjad.</span>
+              <button type="submit" class="btn btn-lime btn-sm">Create Client Account</button>
+            </div>
+          </form>
+
+          <form id="login-form" class="auth-form is-hidden" novalidate>
+            <div>
+              <label for="login-identifier" class="field-label">Email or Username</label>
+              <input id="login-identifier" type="text" required placeholder="alex@example.com or @alexlifts" class="field-input" />
+            </div>
+            <div>
+              <label for="login-password" class="field-label">Password</label>
+              <input id="login-password" type="password" required placeholder="Enter your password" class="field-input" />
+            </div>
+
+            <p id="login-error" role="alert" class="form-error is-hidden"></p>
+            <div class="modal-foot">
+              <span class="modal-foot-note">New client? Switch to Client Sign Up above.</span>
+              <button type="submit" class="btn btn-lime btn-sm">Log In</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="auth-receipt" class="modal-body is-hidden">
+          <div class="receipt-top">
+            <svg class="receipt-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <h3 class="receipt-heading" id="auth-receipt-heading"></h3>
+              <p class="receipt-copy" id="auth-receipt-copy"></p>
+            </div>
+          </div>
+          <div class="receipt-actions">
+            <a id="auth-go-workspace" href="client/TRAINEE.html" class="btn btn-lime btn-sm">Go to Workspace</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="shared.js" defer></script>
+    <script src="function.js" defer></script>
+  </body>
+</html>
